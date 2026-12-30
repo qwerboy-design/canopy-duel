@@ -97,6 +97,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-
 
 #fps{position:fixed;left:50%;bottom:calc(var(--sb,0px) + 4px);transform:translateX(-50%);padding:2px 8px;background:#05070bb8;color:#cfe0ee;font:12px/1.4 ui-monospace,Menlo,monospace;pointer-events:none;z-index:40;white-space:nowrap}
 body:not(.touch) #fps{left:6px;transform:none}
+
+/* 電腦窄視窗：開始鍵獨占一列，其餘三顆排在下面，避免超出畫面 */
+@container (max-width:620px){.go{flex-wrap:wrap}#go{flex:1 0 100%}#vs{flex:2 1 0}.go .q{flex-grow:1}#pick{gap:6px}#pick b{font-size:17px;letter-spacing:0;margin:0;white-space:nowrap}}
 </style></head><body>
 <canvas id="c" aria-label="格鬥畫面"></canvas>
 <div id="hud" hidden><div class="bar l"><div class="nm"><b id="n0"></b><i id="w0"></i></div><div class="hp"><s id="g0"></s><u id="h0"></u></div><div class="mt"><u id="m0"></u></div><div class="gp"><u id="q0"></u></div><div class="ad" id="a0"></div></div><div id="time">60</div><div class="bar r"><div class="nm"><i id="w1"></i><b id="n1"></b></div><div class="hp"><s id="g1"></s><u id="h1"></u></div><div class="mt"><u id="m1"></u></div><div class="gp"><u id="q1"></u></div><div class="ad" id="a1"></div></div><div class="cb l" id="c0"></div><div class="cb r" id="c1"></div><div class="mv l" id="v0"></div><div class="mv r" id="v1"></div></div>
